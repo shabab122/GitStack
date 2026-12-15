@@ -444,10 +444,6 @@ GitStack provisions (or repairs) a private organization repository in Gitea for 
 
 **Scoring:** 70 individual role points + 30 shared team workflow points = 100. The workflow must be complete and the score must be at least **70** to pass.
 
-### Work reviews and notifications
-
-Students push work to the team repository, open **Work reviews**, choose the repository and optional assignment, describe their contribution, select a branch, commit SHA or pull request number (optionally with specific files) and submit. Instructors inspect the saved Git snapshot, open changes in Gitea and mark the review **Reviewed**, **Approved** or **Changes requested** with written feedback. Reviews are private to the student and instructor. Notifications never change mission XP, mission assessment, Gitea files or collaboration scores.
-
 ---
 
 ## Configuration Notes
